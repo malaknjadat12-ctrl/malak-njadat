@@ -1,0 +1,26 @@
+body{
+  text-align:right;
+  background-color:#e3bc4d;
+  border-style: groove;
+  border-color: #7c4500 ;
+  border-width: 30px;
+  background-image: url('pic.JPG');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+p {font-family:sans-serif;
+  font-size: 25px;
+  text-align: right;
+color: black;  }
+h1{
+    font-family:sans-serif;
+    font-size: 25px;
+    color: black;  
+  text-align:center;
+}
+table,th,td{
+  border-style: groove;
+  border-color: #7d4500 ;
+  border-width: 20px;
+}
